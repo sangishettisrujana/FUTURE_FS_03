@@ -1,3 +1,4 @@
+
 # MedCare Clinic Website
 
 A professional multi-specialty clinic website built with HTML, CSS, and JavaScript.
@@ -34,3 +35,6 @@ medcare-clinic/
 │   └── main.js
 └── README.md
 ```
+=======
+# FUTURE_FS_03
+
