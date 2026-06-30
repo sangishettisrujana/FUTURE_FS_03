@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedCare Clinic — Trusted Healthcare, Close to Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-mark">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      MedCare Clinic
+      <span>Healthcare &amp; Wellness</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#doctors">Doctors</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#booking" class="nav-cta">Book Appointment</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-badge">Now accepting new patients</div>
+    <h1>Your Health, Our<br /><em>Priority</em></h1>
+    <p>Compassionate, expert-led care for every stage of life. We combine modern medicine with a personal touch — because you deserve more than just a diagnosis.</p>
+    <div class="hero-actions">
+      <a href="#booking" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Book Appointment
+      </a>
+      <a href="#services" class="btn-ghost">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        Our Services
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-number">15+</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">8,000+</div>
+        <div class="stat-label">Patients Treated</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">12</div>
+        <div class="stat-label">Specialist Doctors</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card">
+      <h3>Quick Appointment</h3>
+      <div class="appt-slot">
+        <div class="appt-icon">🩺</div>
+        <div class="appt-info">
+          <p>General Consultation</p>
+          <span>Today, 10:30 AM</span>
+        </div>
+        <span class="badge-available">Open</span>
+      </div>
+      <div class="appt-slot">
+        <div class="appt-icon">🫀</div>
+        <div class="appt-info">
+          <p>Cardiology</p>
+          <span>Today, 2:00 PM</span>
+        </div>
+        <span class="badge-available">Open</span>
+      </div>
+      <div class="appt-slot">
+        <div class="appt-icon">🧠</div>
+        <div class="appt-info">
+          <p>Neurology</p>
+          <span>Tomorrow, 9:00 AM</span>
+        </div>
+        <span class="badge-available">Open</span>
+      </div>
+      <button class="book-btn-mini" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
+        Book a Slot →
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-header center">
+    <div class="section-label">What We Offer</div>
+    <h2 class="section-title">Comprehensive Medical Services</h2>
+    <p class="section-sub">From routine check-ups to specialist consultations, we offer a full spectrum of healthcare services under one roof.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🩺</div>
+      <h3>General Medicine</h3>
+      <p>Comprehensive diagnosis and treatment for common illnesses, infections, fevers, and preventive health screenings.</p>
+      <a href="#booking" class="service-link">Book now →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🫀</div>
+      <h3>Cardiology</h3>
+      <p>ECG, echocardiography, blood pressure monitoring, and heart health consultations by experienced cardiologists.</p>
+      <a href="#booking" class="service-link">Book now →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🦴</div>
+      <h3>Orthopedics</h3>
+      <p>Treatment for bone, joint, and muscle conditions including fractures, arthritis, sports injuries, and spine issues.</p>
+      <a href="#booking" class="service-link">Book now →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🧒</div>
+      <h3>Pediatrics</h3>
+      <p>Dedicated care for infants, children, and adolescents — vaccinations, growth monitoring, and illness management.</p>
+      <a href="#booking" class="service-link">Book now →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔬</div>
+      <h3>Diagnostics & Lab</h3>
+      <p>In-house blood tests, urine analysis, X-ray, ultrasound, and full-body health check-up packages.</p>
+      <a href="#booking" class="service-link">Book now →</a>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🧴</div>
+      <h3>Dermatology</h3>
+      <p>Skin, hair, and nail consultations. Treatment for acne, eczema, psoriasis, and cosmetic dermatology procedures.</p>
+      <a href="#booking" class="service-link">Book now →</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-image-block">
+    <div class="about-img-main">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M100 30C62 30 31 61 31 99s31 69 69 69 69-31 69-69S138 30 100 30z" fill="currentColor" opacity="0.4"/>
+        <path d="M100 60v80M60 100h80" stroke="white" stroke-width="10" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="about-floating-badge">
+      <div class="badge-circle">🏆</div>
+      <div class="badge-text">
+        <strong>Top-Rated Clinic</strong>
+        <span>Hyderabad Health Awards 2024</span>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="section-label">About MedCare</div>
+    <h2 class="section-title">Trusted Care Since 2009</h2>
+    <p class="section-sub">MedCare Clinic was founded with a single mission: to bring world-class healthcare to every family in our community. Over 15 years, we've grown into a multi-specialty clinic trusted by thousands of patients.</p>
+    <div class="about-features">
+      <div class="feature-row">
+        <div class="feature-dot">✅</div>
+        <div>
+          <h4>NABH Accredited Facility</h4>
+          <p>Our clinic meets the highest national standards for hospital quality and patient safety.</p>
+        </div>
+      </div>
+      <div class="feature-row">
+        <div class="feature-dot">🕐</div>
+        <div>
+          <h4>Same-Day Appointments</h4>
+          <p>We respect your time. Urgent consultations available on the same day, 6 days a week.</p>
+        </div>
+      </div>
+      <div class="feature-row">
+        <div class="feature-dot">💊</div>
+        <div>
+          <h4>In-House Pharmacy</h4>
+          <p>Prescriptions filled immediately on-site, with home delivery available within 5 km.</p>
+        </div>
+      </div>
+      <div class="feature-row">
+        <div class="feature-dot">📱</div>
+        <div>
+          <h4>Digital Health Records</h4>
+          <p>All your reports and prescriptions stored securely and accessible anytime via WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="doctors">
+  <div class="section-header center">
+    <div class="section-label">Meet The Team</div>
+    <h2 class="section-title">Our Specialist Doctors</h2>
+    <p class="section-sub">Highly qualified, empathetic physicians who treat you like family.</p>
+  </div>
+  <div class="doctors-grid">
+    <div class="doctor-card">
+      <div class="doctor-avatar">👨‍⚕️</div>
+      <div class="doctor-info">
+        <h3>Dr. Ramesh Kumar</h3>
+        <p class="specialty">General Medicine &amp; Internal</p>
+        <p>MBBS, MD — 18 years of experience. Former consultant at Apollo Hospitals.</p>
+        <span class="doctor-tag">Mon – Sat, 9am–1pm</span>
+      </div>
+    </div>
+    <div class="doctor-card">
+      <div class="doctor-avatar">👩‍⚕️</div>
+      <div class="doctor-info">
+        <h3>Dr. Priya Sharma</h3>
+        <p class="specialty">Pediatrics &amp; Child Health</p>
+        <p>MBBS, DCH, MD — 12 years. Specialist in neonatal care and childhood nutrition.</p>
+        <span class="doctor-tag">Tue, Thu, Sat</span>
+      </div>
+    </div>
+    <div class="doctor-card">
+      <div class="doctor-avatar">👨‍⚕️</div>
+      <div class="doctor-info">
+        <h3>Dr. Sunil Reddy</h3>
+        <p class="specialty">Cardiology</p>
+        <p>MBBS, DM (Cardio) — 14 years. Advanced cardiac imaging and intervention specialist.</p>
+        <span class="doctor-tag">Mon, Wed, Fri</span>
+      </div>
+    </div>
+    <div class="doctor-card">
+      <div class="doctor-avatar">👩‍⚕️</div>
+      <div class="doctor-info">
+        <h3>Dr. Anita Menon</h3>
+        <p class="specialty">Dermatology</p>
+        <p>MBBS, DVD — 10 years. Expertise in clinical and cosmetic dermatology procedures.</p>
+        <span class="doctor-tag">Mon – Fri, 4pm–8pm</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <div class="section-header center">
+    <div class="section-label">Patient Stories</div>
+    <h2 class="section-title">What Our Patients Say</h2>
+    <p class="section-sub">Real experiences from the families we've had the privilege to care for.</p>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Dr. Ramesh took the time to actually listen to me. After years of misdiagnosis elsewhere, I finally have answers and a treatment plan that works. MedCare changed my life."</blockquote>
+      <div class="reviewer">
+        <div class="reviewer-avatar" style="background:#0E9B8A">SK</div>
+        <div>
+          <div class="reviewer-name">Suresh K.</div>
+          <div class="reviewer-meta">Patient since 2019</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"My daughter was nervous about hospitals, but Dr. Priya made her feel so comfortable. The pediatrics department here is exceptional — warm, patient, and thorough."</blockquote>
+      <div class="reviewer">
+        <div class="reviewer-avatar" style="background:#1B3A6B">LM</div>
+        <div>
+          <div class="reviewer-name">Lakshmi M.</div>
+          <div class="reviewer-meta">Parent of patient</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Same-day appointment, no long wait, diagnosis in under an hour, prescription sent to my phone. This is how healthcare should work. Highly recommend MedCare."</blockquote>
+      <div class="reviewer">
+        <div class="reviewer-avatar" style="background:#533E8A">AV</div>
+        <div>
+          <div class="reviewer-name">Arun V.</div>
+          <div class="reviewer-meta">Verified Google Review</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="booking">
+  <div class="section-label">Book an Appointment</div>
+  <h2 class="section-title">Schedule Your Visit</h2>
+  <p class="section-sub">Fill in the form below and our team will confirm your appointment within 30 minutes.</p>
+  <div class="booking-form">
+    <div class="form-row">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="fname" placeholder="e.g. Suresh Kumar" />
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="phone" placeholder="+91 98765 43210" />
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Department</label>
+        <select id="dept">
+          <option value="">Select department</option>
+          <option>General Medicine</option>
+          <option>Cardiology</option>
+          <option>Orthopedics</option>
+          <option>Pediatrics</option>
+          <option>Dermatology</option>
+          <option>Diagnostics / Lab</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Preferred Date</label>
+        <input type="date" id="date" />
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group form-full">
+        <label>Brief Description (optional)</label>
+        <textarea id="notes" rows="3" placeholder="Describe your symptoms or reason for visit..."></textarea>
+      </div>
+    </div>
+    <button class="submit-btn" onclick="submitForm()">Confirm Appointment →</button>
+    <p class="form-note">🔒 Your information is kept strictly confidential. We'll call to confirm within 30 minutes.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div>
+    <div class="section-label">Find Us</div>
+    <h2 class="section-title">Contact &amp; Location</h2>
+    <p class="section-sub" style="margin-bottom:36px">We're easy to reach — walk in or call ahead. Our staff is here to help.</p>
+    <div class="contact-item">
+      <div class="contact-icon">📍</div>
+      <div>
+        <h4>Address</h4>
+        <p>Plot No. 42, Beside SBI Bank,<br />Uppal Main Road, Hyderabad – 500039</p>
+      </div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">📞</div>
+      <div>
+        <h4>Phone</h4>
+        <p>+91 40 2712 3456 (Clinic)<br />+91 98765 43210 (Emergency / WhatsApp)</p>
+      </div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">✉️</div>
+      <div>
+        <h4>Email</h4>
+        <p>appointments@medcareclinic.in<br />info@medcareclinic.in</p>
+      </div>
+    </div>
+    <div style="background:var(--cream);border-radius:var(--radius);padding:20px;border:1px solid var(--border);">
+      <h4 style="font-size:14px;color:var(--navy);font-weight:600;margin-bottom:12px;">Clinic Hours</h4>
+      <table class="hours-table">
+        <tr><td class="day">Monday – Friday</td><td class="time">9:00 AM – 9:00 PM</td></tr>
+        <tr><td class="day">Saturday</td><td class="time">9:00 AM – 5:00 PM</td></tr>
+        <tr><td class="day">Sunday</td><td class="time closed">Closed (Emergency: 24/7)</td></tr>
+      </table>
+    </div>
+    <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652C8.104 23.345 10.057 23.8 12.045 23.8c6.556 0 11.91-5.334 11.91-11.9 0-3.179-1.24-6.165-3.435-8.451zm-8.477 18.3c-1.786 0-3.535-.479-5.065-1.383l-.36-.214-3.754.978.999-3.648-.235-.374A9.86 9.86 0 012.1 11.893c.003-5.45 4.437-9.893 9.948-9.893 2.654 0 5.15 1.024 7.03 2.886a9.85 9.85 0 012.893 6.989c-.003 5.448-4.437 9.874-9.926 9.874zm5.452-7.409l-.688-.345s-1.007-.442-1.65-.735c-.07-.031-.142-.046-.215-.046-.17 0-.338.06-.476.185-.014.012-.675.797-.835.987-.156.185-.317.208-.584.07-.267-.14-1.127-.413-2.148-1.318-.794-.705-1.33-1.577-1.487-1.844-.157-.267-.017-.41.118-.543.12-.12.267-.313.4-.469.133-.156.177-.267.266-.445.088-.179.044-.334-.023-.469-.066-.134-.584-1.398-.8-1.916-.212-.5-.427-.433-.584-.44-.152-.008-.324-.01-.497-.01a.96.96 0 00-.689.322c-.235.252-.9.878-.9 2.143s.92 2.488 1.049 2.659c.13.172 1.803 2.747 4.369 3.851.61.263 1.086.42 1.456.538.611.195 1.166.168 1.605.102.49-.073 1.508-.615 1.721-1.209.213-.593.213-1.101.149-1.209z"/></svg>
+      Chat on WhatsApp
+    </a>
+  </div>
+  <div>
+    <div class="map-frame">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+      </svg>
+      <p style="color:var(--teal);font-weight:600;">MedCare Clinic</p>
+      <p style="color:var(--text-muted);font-size:13px;text-align:center;padding:0 20px">Plot 42, Uppal Main Road, Hyderabad</p>
+      <a href="https://maps.google.com/?q=Uppal,Hyderabad" target="_blank" style="background:var(--teal);color:white;padding:10px 22px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">
+        Open in Google Maps ↗
+      </a>
+    </div>
+    <div style="background:var(--navy);border-radius:var(--radius);padding:24px;margin-top:20px;text-align:center;">
+      <p style="color:rgba(255,255,255,0.5);font-size:12px;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:8px">Emergency / 24×7 Helpline</p>
+      <a href="tel:+919876543210" style="color:var(--teal-mid);font-size:28px;font-weight:700;text-decoration:none;font-family:'DM Serif Display',serif">+91 98765 43210</a>
+      <p style="color:rgba(255,255,255,0.4);font-size:13px;margin-top:6px">Available round the clock, 365 days</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">
+        <div class="logo-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          MedCare Clinic
+          <span>Healthcare &amp; Wellness</span>
+        </div>
+      </div>
+      <p>Trusted multi-specialty healthcare in Hyderabad. We are committed to your wellbeing at every stage of life.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">General Medicine</a></li>
+        <li><a href="#services">Cardiology</a></li>
+        <li><a href="#services">Pediatrics</a></li>
+        <li><a href="#services">Dermatology</a></li>
+        <li><a href="#services">Diagnostics</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Clinic</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#doctors">Our Doctors</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#booking">Book Appointment</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+914027123456">040 2712 3456</a></li>
+        <li><a href="https://wa.me/919876543210">WhatsApp Us</a></li>
+        <li><a href="mailto:info@medcareclinic.in">info@medcareclinic.in</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 MedCare Clinic, Hyderabad. All rights reserved.</span>
+    <span>Built for the community.</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast">✅ Appointment request submitted! We'll call you shortly.</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
